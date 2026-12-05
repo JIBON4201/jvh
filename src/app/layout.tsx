@@ -52,6 +52,10 @@ export default function RootLayout({
 }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+      <meta
+        name="google-site-verification"
+        content="jDcz2afZCA0dBgzPUPlr0YdouRvecPtWhOjrhzJDi1Q"
+      />
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <Header />
         <main className="flex-1">{children}</main>
