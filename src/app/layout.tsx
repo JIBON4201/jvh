@@ -21,23 +21,23 @@ export const metadata: Metadata = {
     default: "AI Tool Hub – Free Online Tools",
   },
   description:
-    "Free online tools for image resizing, compression, conversion and more. All processing happens locally in your browser.",
+    "Free online tools for image resizing, compression, and conversion. Resize images, adjust dimensions, convert formats — all processed locally in your browser.",
   authors: [{ name: "AI Tool Hub" }],
-  openGraph: {
-    title: "AI Tool Hub – Free Online Tools",
-    description:
-      "Free online tools for image resizing, compression, conversion and more. All processing happens locally in your browser.",
-    url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
-    siteName: "AI Tool Hub",
-    type: "website",
-    locale: "en_US",
-  },
-  twitter: {
-    card: "summary",
-    title: "AI Tool Hub – Free Online Tools",
-    description:
-      "Free online tools for image resizing, compression, conversion and more. All processing happens locally in your browser.",
-  },
+    openGraph: {
+      title: "AI Tool Hub – Free Online Tools",
+      description:
+        "Free online tools for image resizing, compression, and conversion. Resize images, adjust dimensions, convert formats — all processed locally in your browser.",
+      url: process.env.NEXT_PUBLIC_SITE_URL || "https://aitoolhub.xyz",
+      siteName: "AI Tool Hub",
+      type: "website",
+      locale: "en_US",
+    },
+    twitter: {
+      card: "summary",
+      title: "AI Tool Hub – Free Online Tools",
+      description:
+        "Free online tools for image resizing, compression, and conversion. Resize images, adjust dimensions, convert formats — all processed locally in your browser.",
+    },
   icons: {
     icon: [
       { url: "/favicon.ico", type: "image/x-icon" },

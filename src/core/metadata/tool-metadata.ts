@@ -53,7 +53,7 @@ export function getHomepageMetadata(): Metadata {
   return {
     title: "Resize Image Online – Free Image Resizer | AI Tool Hub",
     description:
-      "Resize images online for free. Change image dimensions, convert JPG, PNG and WebP, and optimize image quality directly in your browser. No uploads — everything processes locally.",
+      "Resize images online for free. Adjust dimensions, convert JPG/PNG/WebP — all processed locally in your browser. No uploads, fast and private.",
     keywords: [
       "resize image",
       "image resizer online",
@@ -68,7 +68,7 @@ export function getHomepageMetadata(): Metadata {
     openGraph: {
       title: "Resize Image Online – Free Image Resizer | AI Tool Hub",
       description:
-        "Resize images online for free. Change image dimensions, convert JPG, PNG and WebP, and optimize image quality directly in your browser.",
+        "Resize images online for free. Adjust dimensions, convert JPG/PNG/WebP — all processed locally in your browser. No uploads, fast and private.",
       url: siteUrl("/"),
       type: "website",
       siteName: "AI Tool Hub",
@@ -77,7 +77,7 @@ export function getHomepageMetadata(): Metadata {
       card: "summary",
       title: "Resize Image Online – Free Image Resizer | AI Tool Hub",
       description:
-        "Resize images online for free. Change image dimensions, convert JPG, PNG and WebP, and optimize image quality directly in your browser.",
+        "Resize images online for free. Adjust dimensions, convert JPG/PNG/WebP — all processed locally in your browser. No uploads, fast and private.",
     },
     robots: { index: true, follow: true },
   };
